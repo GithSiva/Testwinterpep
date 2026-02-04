@@ -1,0 +1,9 @@
+html, div{
+    text-align: center;
+    flex: auto;
+    background-color: bisque;
+}
+
+button{
+    background-color: aqua;
+}
